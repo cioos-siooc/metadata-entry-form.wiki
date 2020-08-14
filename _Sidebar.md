@@ -1,2 +1,2 @@
 * [[Home]]
-  * [[React Tutorial's and How To's]]
+  * [[React Tutorials & How To's]]
