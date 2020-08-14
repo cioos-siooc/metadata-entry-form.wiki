@@ -1,8 +1,11 @@
 ## Background
-React is a javascript framework that combines templating, rerendering during user activity and reusable components. We've chosen Material-UI as a CSS framework to give us a functional, responsive and modern website without having to create the web components ourselves.
+React is a javascript framework that combines templating, rerendering during user activity and reusable components. We've chosen Material-UI as a CSS framework to give us a functional, responsive and modern website without having to create the web components ourselves. While Material-UI provides building blocks for us to use material.io is google's open source design system which has best practices for using material.
 
-You can find more about react here: https://reactjs.org/
-You can find more about Material-UI here: https://material-ui.com/
+I suggest reading about all 3 before jumping in.
+https://reactjs.org/
+https://material-ui.com/
+https://material.io/
+
 
 ## Setup
 To write React code you need Node.js and your favourite IDE or text editor. I'm biased towards Visual Studio Code for javascript development (https://code.visualstudio.com/)
