@@ -1,5 +1,5 @@
 # Creating a Web Page
-Ensure that you have read [[React Tutorials and How To's]] before writing a web page. Each file created in this tutorial should be unit tested. The tutorial does not cover how to write unit testing but you can learn how at [[How To: Write a unit test for components]]. This page also assumes that you're writing using the [Atomic Model](https://bradfrost.com/blog/post/atomic-web-design/)
+Ensure that you have read [[React Tutorials and How To's]] before writing a web page. Each file created in this tutorial should be unit tested. The tutorial does not cover how to write unit testing but you can learn how at [[How To: Write a unit test in javascript]]. This page also assumes that you're writing using the [Atomic Model](https://bradfrost.com/blog/post/atomic-web-design/)
 
 This will go over creating Pages, Templates, and Organisms. Atoms in our case are components imported using Material-UI (Buttons, tables and other basic building blocks). A Molecule is a combination of a few atoms into a reusable pattern (ie: A table with a header, a group of buttons at the end of a form or a confirmation dialog).
 
